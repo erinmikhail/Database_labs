@@ -1,7 +1,3 @@
---  «Сервис аренды автомобилей»
--- Лабораторная работа №1
-
-
 -- 0. Создание БД
 CREATE DATABASE car_rental_db_lab1
 	WITH ENCODING 'UTF8';

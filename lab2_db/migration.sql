@@ -31,10 +31,10 @@ ALTER TABLE rental_options ADD CONSTRAINT chk_price_at_rental
 
 UPDATE cars c
 SET status = CASE
-                 WHEN EXISTS (SELECT 1 FROM rentals r
-                              WHERE r.car_id = c.car_id AND r.status = 'active')
-                     THEN 'rented'
-                 ELSE 'available'
+                WHEN EXISTS (SELECT 1 FROM rentals r
+                            WHERE r.car_id = c.car_id AND r.status = 'active')
+                    THEN 'rented'
+                ELSE 'available'
              END
 WHERE c.status IN ('available', 'rented');
 
